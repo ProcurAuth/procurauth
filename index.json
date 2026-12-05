@@ -14,11 +14,11 @@
   {
     "project": "hune",
     "repo": "ProcurAuth/hune",
-    "tag": "v0.9.4",
+    "tag": "v0.9.5",
     "protocol": "1.1",
     "procurauth_tag": "v1.1.1",
     "status": "compliant",
-    "date": "2026-12-05T11:59:08Z",
+    "date": "2026-12-05T13:50:58Z",
     "roles": [
       "pep"
     ]
