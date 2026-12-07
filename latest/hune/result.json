@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-06T19:37:58Z",
+  "date": "2026-12-07T13:43:57Z",
   "procurauth_tag": "v1.1.1",
   "project": "hune",
   "protocol": "1.1",
   "repo": "ProcurAuth/hune",
   "runner_version": "1.1.1",
-  "seconds": 25,
+  "seconds": 26,
   "series": {
     "U": {
       "cases": 127,
@@ -84,5 +84,5 @@
     }
   },
   "status": "compliant",
-  "tag": "v0.9.10"
+  "tag": "v0.10.0"
 }
