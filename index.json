@@ -2,11 +2,11 @@
   {
     "project": "clickhouse-dash",
     "repo": "Circular-fi/Clickhouse-dash",
-    "tag": "v1.6.0",
+    "tag": "v1.6.1",
     "protocol": "1.1",
     "procurauth_tag": "v1.1.1",
     "status": "compliant",
-    "date": "2026-11-24T12:28:25Z",
+    "date": "2026-12-10T22:08:24Z",
     "roles": [
       "pep"
     ]
